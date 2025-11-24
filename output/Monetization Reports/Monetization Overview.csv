@@ -1,0 +1,48 @@
+Table: Nth day - Total revenue
+nthDay,totalRevenue
+0003,717.6
+0001,567.85
+0000,209.3
+
+Table: Nth day - Purchase revenue
+nthDay,purchaseRevenue
+0003,717.6
+0001,567.85
+0000,209.3
+
+Table: Nth day - Total ad revenue
+No data
+
+Table: Nth day - Total purchasers
+nthDay,totalPurchasers
+0001,3
+0003,3
+0000,1
+
+Table: Nth day - First time purchasers
+nthDay,firstTimePurchasers
+0001,3
+0003,3
+0000,1
+
+Table: Nth day - Average purchase revenue per paying user
+nthDay,averagePurchaseRevenuePerPayingUser
+0003,239.20000000000002
+0000,209.3
+0001,189.28333333333333
+
+Table: Item name - Items purchased
+itemName,itemPurchaseQuantity
+WP Ultimate CSV Importer Pro,6
+WP Ultimate CSV Importer &#8211; Custom Fields Import,1
+
+Table: Order coupon - Items purchased
+orderCoupon,itemPurchaseQuantity
+bftreat30,5
+,1
+bftreatcf25,1
+
+Table: Item list name - Items purchased
+itemListName,itemPurchaseQuantity
+(not set),7
+

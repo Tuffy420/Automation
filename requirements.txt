@@ -1,0 +1,6 @@
+google-api-python-client==2.93.0
+google-auth==2.22.1
+google-analytics-data==1.6.0
+pandas==2.2.3
+apscheduler==3.11.1
+python-dotenv==1.0.0

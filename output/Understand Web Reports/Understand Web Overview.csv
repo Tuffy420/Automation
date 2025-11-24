@@ -1,0 +1,956 @@
+Table: Country ID - Active users
+countryId,activeUsers
+CN,285
+IN,167
+JP,141
+US,125
+SG,78
+GB,52
+ES,44
+DE,24
+FR,23
+NL,22
+IT,19
+PK,19
+BR,14
+AU,13
+BD,12
+CA,10
+RO,10
+TR,9
+NG,8
+ID,7
+RU,7
+UA,7
+VN,7
+CL,6
+IE,6
+MX,6
+PL,6
+TH,6
+AE,5
+ZA,5
+AT,4
+HK,4
+IL,4
+MY,4
+RS,4
+SE,4
+DK,3
+EG,3
+HU,3
+SK,3
+AR,2
+BE,2
+BG,2
+CH,2
+EE,2
+FI,2
+GH,2
+HR,2
+KE,2
+MA,2
+PH,2
+PT,2
+VE,2
+,1
+(not set),1
+AL,1
+AM,1
+BF,1
+GE,1
+GR,1
+GT,1
+IR,1
+KH,1
+KW,1
+LB,1
+LT,1
+MD,1
+MF,1
+MK,1
+PE,1
+RE,1
+SI,1
+SY,1
+TT,1
+TZ,1
+UY,1
+UZ,1
+ZM,1
+
+Table: Country - Active users
+country,activeUsers
+China,285
+India,167
+Japan,141
+United States,125
+Singapore,78
+United Kingdom,52
+Spain,44
+Germany,24
+France,23
+Netherlands,22
+Italy,19
+Pakistan,19
+Brazil,14
+Australia,13
+Bangladesh,12
+Canada,10
+Romania,10
+Türkiye,9
+Nigeria,8
+Indonesia,7
+Russia,7
+Ukraine,7
+Vietnam,7
+Chile,6
+Ireland,6
+Mexico,6
+Poland,6
+Thailand,6
+South Africa,5
+United Arab Emirates,5
+Austria,4
+Hong Kong,4
+Israel,4
+Malaysia,4
+Serbia,4
+Sweden,4
+Denmark,3
+Egypt,3
+Hungary,3
+Slovakia,3
+Argentina,2
+Belgium,2
+Bulgaria,2
+Croatia,2
+Estonia,2
+Finland,2
+Ghana,2
+Kenya,2
+Morocco,2
+Philippines,2
+Portugal,2
+Switzerland,2
+Venezuela,2
+,1
+(not set),1
+Albania,1
+Armenia,1
+Burkina Faso,1
+Cambodia,1
+Georgia,1
+Greece,1
+Guatemala,1
+Iran,1
+Kuwait,1
+Lebanon,1
+Lithuania,1
+Moldova,1
+North Macedonia,1
+Peru,1
+Réunion,1
+Slovenia,1
+St. Martin,1
+Syria,1
+Tanzania,1
+Trinidad & Tobago,1
+Uruguay,1
+Uzbekistan,1
+Zambia,1
+
+Table: City - Active users
+city,activeUsers
+(not set),178
+Lanzhou,114
+Singapore,78
+,65
+Chennai,62
+Madurai,31
+Ashburn,19
+Coimbatore,13
+London,13
+Osaka,12
+New York,10
+Council Bluffs,9
+Chiyoda City,8
+Shanghai,8
+Amsterdam,7
+Karachi,7
+Los Angeles,7
+Madrid,7
+Shibuya,7
+Sydney,7
+Delhi,6
+Dhaka,6
+Frankfurt am Main,6
+Shinjuku City,6
+Ahmedabad,5
+Bengaluru,5
+Brisbane,5
+Fukuoka,5
+Kobe,5
+Lahore,5
+Milan,5
+Barcelona,4
+Faisalabad,4
+Hanoi,4
+Jaipur,4
+Lagos,4
+Minato City,4
+Santiago,4
+Sapporo,4
+Tirunelveli,4
+Toronto,4
+Yokohama,4
+Abu Dhabi,3
+Bangkok,3
+Belgrade,3
+Brighton and Hove,3
+Dnipro,3
+Dublin,3
+Hamamatsu,3
+Hangzhou,3
+Hong Kong,3
+Indore,3
+Istanbul,3
+Kyiv,3
+Mumbai,3
+Nagoya,3
+Navan,3
+Nerima City,3
+Paris,3
+Playa del Carmen,3
+Pune,3
+Saitama,3
+Salem,3
+San Jose,3
+Sendai,3
+Suzhou,3
+Aarhus,2
+Accra,2
+Ankara,2
+Atlanta,2
+Birmingham,2
+Bordeaux,2
+Bratislava,2
+Budapest,2
+Caserta,2
+Chiba,2
+Czestochowa,2
+Dubai,2
+Edinburgh,2
+Edmonton,2
+Ghaziabad,2
+Gurugram,2
+Ibadan,2
+Ichikawa,2
+Imperatriz,2
+Jashore,2
+Kita City,2
+Kolkata,2
+Kyoto,2
+Leeds,2
+Lviv,2
+Marbella,2
+Mexico City,2
+Moscow,2
+Munich,2
+Nagpur,2
+Nara,2
+Niiza,2
+North Charleston,2
+Padua,2
+Rajkot,2
+Reston,2
+Salt Lake City,2
+Sao Paulo,2
+Swindon,2
+Tallinn,2
+Tel Aviv-Yafo,2
+Thoothukudi,2
+Utrecht,2
+Utsunomiya,2
+Vienna,2
+Warsaw,2
+Zhuhai,2
+6th of October City,1
+Abuja,1
+Ageo,1
+Akersberga,1
+Anaheim,1
+Angouleme,1
+Antalya,1
+Aomori,1
+Baltimore,1
+Bando,1
+Bandung,1
+Barasat,1
+Batam,1
+Bayan Lepas,1
+Beijing,1
+Beirut,1
+Belfast,1
+Benoni,1
+Berlin,1
+Bezerros,1
+Biddulph,1
+Bilbao,1
+Bloemfontein,1
+Blumenau,1
+Boras,1
+Boston,1
+Bowie,1
+Brasilia,1
+Bremen,1
+Bruges,1
+Buckley,1
+Buenos Aires,1
+Buftea,1
+Buhl,1
+Butler,1
+Cape Coral,1
+Cape Town,1
+Castleford,1
+Chamonix,1
+Chapadinha,1
+Chattogram,1
+Chicago,1
+Chisinau,1
+Chuo City,1
+Clearwater,1
+Cobourg,1
+Cologne,1
+Corabia,1
+Cournon-d'Auvergne,1
+Cumana,1
+Curitiba,1
+Cutler Bay,1
+Dallas,1
+Dalung,1
+Dar es Salaam,1
+Des Moines,1
+Deventer,1
+Dinajpur,1
+Donetsk,1
+Donostia-San Sebastian,1
+Dos Hermanas,1
+Drogheda,1
+Dundee,1
+Dusseldorf,1
+Eindhoven,1
+El Prat de Llobregat,1
+Elazig,1
+Eskisehir,1
+Espoo,1
+Essen,1
+Fanayama,1
+Florence,1
+Forest City,1
+Freising,1
+Fresno,1
+Fuchu,1
+Fuji,1
+Fujioka,1
+Fukui,1
+Funabashi,1
+Garden Grove,1
+Gijon,1
+Gouda,1
+Graz,1
+Grenoble,1
+Guatemala City,1
+Ha Long,1
+Hachinohe,1
+Halmstad,1
+Hamburg,1
+Hattersheim am Main,1
+Heerhugowaard,1
+Helsinki,1
+Higashimurayama,1
+Himeji,1
+Hiroshima,1
+Ho Chi Minh City,1
+Hod Hasharon,1
+Hyderabad,1
+Iasi,1
+Imola,1
+Indianapolis,1
+Islamabad,1
+Isparta,1
+Iwaizumi,1
+Jagadhri,1
+Jakarta,1
+Jalandhar,1
+Jandira,1
+Jiaxing,1
+Johannesburg South,1
+Kariyapatti,1
+Kashiba,1
+Kashihara,1
+Kashiwa,1
+Kassel,1
+Kasukabe,1
+Kawasaki,1
+Keene,1
+Kharkiv,1
+Kingston,1
+Kissimmee,1
+Kisumu,1
+Kitakyushu,1
+Kiyosu,1
+Kizugawa,1
+Kodaira,1
+Kokubunji,1
+Koto City,1
+Krasnoyarsk,1
+Kuala Lumpur,1
+Kuki,1
+Kumano,1
+Kurashiki,1
+Kurayoshi,1
+Kusatsu,1
+L'Isle-Jourdain,1
+Laconia,1
+Lafayette,1
+Lakewood,1
+Langenhagen,1
+Las Palmas de Gran Canaria,1
+Las Pinas,1
+Latina,1
+Le Teich,1
+Limerick,1
+Lincolnwood,1
+Lino Lakes,1
+Lisbon,1
+Lleida,1
+Londrina,1
+Lucknow,1
+Ludhiana,1
+Lugo,1
+Lusaka,1
+Luxor,1
+Lysekil,1
+Lyuboml',1
+Maebashi,1
+Maipu,1
+Makassar,1
+Marrakesh,1
+Marseille,1
+Marshfield,1
+Matsudo,1
+Matsumoto,1
+Meguro City,1
+Melbourne,1
+Melrose,1
+Middlesbrough,1
+Mira Bhayandar,1
+Modi'in-Maccabim-Re'ut,1
+Moirans,1
+Molfetta,1
+Monnaie,1
+Montevideo,1
+Montpellier,1
+Mueang Chiang Mai District,1
+Municipality of Ivancna Gorica,1
+Municipality of Strumitsa,1
+Munster,1
+Murcia,1
+Nairobi,1
+Nakano City,1
+Needham,1
+New Delhi,1
+New Orleans,1
+Newhaven,1
+Nha Trang,1
+Nice,1
+Nieuw-Vennep,1
+Niigata,1
+Nishitokyo,1
+Nizhny Novgorod,1
+Noida,1
+Norderstedt,1
+Oakland,1
+Odesa,1
+Okemos,1
+Olstykke,1
+Omaha,1
+Orpington,1
+Ouagadougou,1
+Overland Park,1
+Oxford,1
+Palacios,1
+Palma,1
+Pasig,1
+Paso Robles,1
+Pensacola,1
+Perg,1
+Perm,1
+Petaling Jaya,1
+Philadelphia,1
+Pilisvorosvar,1
+Pimpri-Chinchwad,1
+Piraeus,1
+Plymouth,1
+Port Chester,1
+Port of Spain,1
+Portsmouth,1
+Powell,1
+Prayagraj,1
+Prineville,1
+Purmerend,1
+Quimper,1
+Rahim Yar Khan,1
+Ravenna,1
+Rennes,1
+Reno,1
+Richardson,1
+Rio de Janeiro,1
+Roodepoort,1
+Roosendaal,1
+Rosario,1
+Rotterdam,1
+Rouen,1
+Rowlett,1
+Rudolstadt,1
+Rzeszow,1
+Sabadell,1
+Sabang,1
+Saga,1
+Sagamihara,1
+Sahibzada Ajit Singh Nagar,1
+Sahiwal,1
+Saint Petersburg,1
+Saint Pierre,1
+Sakai,1
+Sala Dan,1
+Sale,1
+Salgueiro,1
+Salmiya,1
+Samorin,1
+San Cristobal,1
+San Diego,1
+San Leandro,1
+San Sebastian de los Reyes,1
+Sankarankovil,1
+Sant Cugat del Valles,1
+Sant'Ambrogio di Valpolicella,1
+Santa Rosa,1
+Santiago de Queretaro,1
+Sao Lourenco da Mata,1
+Sarasota,1
+Satellite Beach,1
+Satu Mare,1
+Seri Kembangan,1
+Shimizu,1
+Shimotsuma,1
+Shinagawa City,1
+Sileby,1
+Sivakasi,1
+Skewen,1
+Skjern,1
+South Plainfield,1
+Spijkenisse,1
+Stockholm,1
+Stockport,1
+Suginami City,1
+Suita,1
+Surat,1
+Surrey,1
+Takasaki,1
+Tashkent,1
+Tbilisi,1
+Tehran,1
+Tendo,1
+The Dalles,1
+The Woodlands,1
+Tiruchirappalli,1
+Tongi,1
+Toon,1
+Toride,1
+Torre del Mar,1
+Turin,1
+Udine,1
+Udupi,1
+Ueda,1
+Urasoe,1
+Varese,1
+Varna,1
+Vecindario,1
+Venlo,1
+Vero Beach,1
+Vigo,1
+Vigonza,1
+Vilnius,1
+Vinnytsia,1
+Visakhapatnam,1
+Vitoria-Gasteiz,1
+Vlaardingen,1
+Wakayama,1
+Washington,1
+Watertown,1
+Wauwatosa,1
+Wenzhou,1
+Whitley Bay,1
+Wiesbaden,1
+Windsor,1
+Woluwe-Saint-Lambert,1
+Wschowa,1
+Wymondham,1
+Wyndmoor,1
+Wyoming,1
+Yao,1
+Yokkaichi,1
+Zagreb,1
+Zamora,1
+Zaporizhzhia,1
+Zaragoza,1
+Zurich,1
+
+Table: Nth day - Average engagement time per active user
+nthDay,userEngagementDuration
+0001,15256
+0000,15205
+0003,13585
+0002,12225
+
+Table: Nth day - Average purchase revenue per active user
+nthDay,purchaseRevenue
+0003,717.6
+0001,567.85
+0000,209.3
+
+Table: Nth day - Engaged sessions per active user
+nthDay,engagedSessions
+0000,199
+0002,185
+0003,184
+0001,173
+
+Table: Nth day - Average engagement time per session
+nthDay,averageSessionDuration
+0003,217.12100858163265
+0002,210.67521680053193
+0000,210.14589587281796
+0001,170.95016726075949
+
+Table: Event name - Event count
+eventName,eventCount
+scroll_depth,2896
+page_view,2689
+user_engagement,2050
+session_start,1555
+first_visit,1026
+begin_checkout,644
+add_to_cart,314
+checkout,70
+csv_sales_funnel,70
+click,32
+view_item_list,28
+remove_from_cart,24
+all_checkout,8
+all_sales,8
+csv_sales_all,8
+ga4_google_calendar_sales_funnel,8
+lead_capture_sales_funnel,8
+leads_builder_sales,8
+vt_mc_sales,8
+vtiger_mailchimp_sales_funnel,8
+purchase,7
+file_download,4
+mailto,4
+
+Table: Page title and screen class - Views
+pageTitle,screenPageViews
+Smackcoders | WordPress Solutions for Growing Businesses,379
+WordPress CSV/XML Data Import With Ultimate CSV Importer,336
+Smackcoders My Account Portal,197
+Sample CSV & XML Files - WP Ultimate CSV/XML Importer,133
+Smackcoders Black Friday & Cyber Monday Deals 2025,120
+Page Not Found - Smackcoders Inc,96
+Best WordPress Plugins to Upgrade Your Website,81
+Checkout - Smackcoders,70
+WP Ultimate CSV Importer Pricing – Choose Your Plan,50
+How to Import CSV File in Wordpress? | Ultimate CSV Importer,48
+Contact Us - Smackcoders,46
+Boost Sales with WordPress Leads Builder,33
+Smackcoders Blog | Product Features and Post,32
+WP Ultimate CSV Importer Troubleshooting Guide – Easy Fixes,31
+WP Ultimate CSV Importer - Documentations,28
+Importación CSV/XML WordPress con Importador definitivo de CSV,27
+WP Ultimate CSV Importer Pro Features | Your Import Solution,26
+WordPressで外部URLをアイキャッチ画像として追加する方法,26
+Documentation - Smackcoders Inc,24
+Optimize data export with Ultimate Exporter,24
+Career & Latest Job Openings | Find Your Dream Job Today,23
+How to Install WAMP and XAMPP Locally | Step-by-Step Guide,19
+"View Shopping Cart Items - Smackcoders Products, Plugins and Modules",18
+カスタム投稿タイプデータを簡単にインポート＆エクスポート,18
+プラグインなしでCSVをインポートする方法,17
+Smackcoders Support,15
+How to Import WordPress Categories and Tags,14
+About Us | Smackcoders,13
+"How to Import, Update & Schedule WordPress Data Easily",13
+Smackcoders | 成長中のビジネスのためのWordPressソリューション,13
+WooCommerce to Shopify Integration – Real-Time Sync,13
+Enhance Lead Generation with Leads Builder - Boost CRM!,12
+How to Import Variable Products in WooCommerce via CSV,12
+Smackcoders | Soluciones WordPress para Crecer tu Negocio,12
+WordPressでCSVファイルをインポートする方法:詳細ガイド,12
+高度なカスタムフィールドのエクスポートとインポート方法,12
+Add External URLs as Featured Images in WordPress,11
+WP Ultimate CSV Importer Pro – Changelog & Updates,11
+CSV Importer を使用した高度なカスタムフィールドのインポートの管理,10
+How to Install Ioncube Loaders | Complete Guide,10
+WP-クロンを強化してWebサイトの効率を向上,10
+WordPress で ACF を使用してカスタムフィールドを作成する方法,10
+WordPressでCSVファイルをインポートする方法は?,10
+Create Custom Taxonomies with ACF Plugin – Easy Guide,9
+Elevate CRM with Ecommerce Integration: Boost Leads Builder!,9
+How to Import Images into WordPress | Ultimate CSV Importer,9
+JetEngine Data Import & Export with WP Ultimate CSV Importer,9
+究極のCSVインポーターを使用したWordPress CSV / XMLデータのインポート,9
+How to Import Advanced Custom Fields (ACF) via CSV/XML,8
+Import WooCommerce Products Using WP Ultimate CSV Importer,8
+Enable & Configure WP-Cron for Better WordPress Performance,7
+ExcelからWordPressにデータをインポートする方法は?,7
+How to Restore WordPress Site from Backup – Easy Guide,7
+JetEngine Import/Export with WP Ultimate CSV Importer,7
+Pasos sencillos para instalar WAMP y XAMPP,7
+"Scaling WooCommerce for Growth: Manage Large Catalogs, Orders",7
+WooCommerce to Shopify Integration Archives - Smackcoders Inc,7
+WooCommerce to Shopify Integration – Authentication Setup,7
+Crocoblock JetEngine Import Export Deals with CSV Importer,6
+Exportar e importar campos personalizados avanzados,6
+How to Import CSV file in WordPress – Step-by-Step Guide,6
+How to Import and Export Polylang Multilingual Content,6
+Import Serialized Fields Data in WordPress - CSV Importer,6
+Import WPML multilingual content to WordPress,6
+"Import WordPress Posts, Pages & CPTs Easily via CSV/XML",6
+Partner with Smackcoders - Product / Services,6
+WP Ultimate Exporter Archives - Smackcoders Inc,6
+Wordpress Leads Builder For Any CRM Pro Archives - Smackcoders Inc,6
+ACFプラグインでカスタム分類法ーを解き放つ,5
+Create & Import Custom Post Types in WordPress – Easy Guide,5
+Create a Multilingual Website with WPML – Ultimate Guide,5
+"Export and Import Single WordPress Page, Post, and Product",5
+Follow Up Emails Plugin Documentation | Automate Emails,5
+How to Export and Import Advanced Custom Fields in WordPress,5
+How to Import and Export user members in WordPress,5
+Import & Export Custom Post Types Plugin Data with Ease,5
+"Import ACF Custom Fields from CSV, XML, or Excel File",5
+NextGEN ギャラリー画像のインポートとエクスポート方法,5
+Optimize WordPress Database for Large Sites,5
+Privacy Policy: We Safeguard Your Information,5
+Top 10 WooCommerce Affiliate Plugins for 2025 – Best Picks,5
+WPMLで多言語ウェブサイトを作成:究極のガイド,5
+WordPressに画像をインポートする方法,5
+WordPressページのインポート方法：ステップバイステップガイド,5
+方法エクスポート インポート 単一のWordPress投稿,5
+A Complete WordPress Security Checklist Guide,4
+Advanced Import Filters with Conditions,4
+Effortless WordPress Users Sync: Convert Leads with Ease!,4
+How to Export WordPress Data Using WP Query,4
+How to Export WordPress Users: An Easy Step-by-Step Guide,4
+How to Import CSV Files in WordPress Without a Plugin,4
+How to Import WordPress Pages: Step-by-Step Guide,4
+How to Import and Export NextGEN Gallery Images,4
+Import Export Gravity Forms Entries with CSV Importer,4
+"Import WooCommerce Products, Orders, & more from CSV, or XML",4
+LearnPress Data Import via CSV/XML file - Quick & Easy Guide,4
+"SEO Meta Data Import from CSV, XML or Excel to WordPress",4
+Smackcoders terms and conditions,4
+Unleash Potential: Ultimate Exporter- Enhance Your Exports,4
+WAMPとXAMPPをインストールする簡単な手順,4
+WordPressでカスタム投稿タイプを作成＆インポートする簡単ガイド,4
+WordPressのカテゴリとタグをインポートするとCSV Importer,4
+WordPressのスマートプラグイン |あなたのウェブサイトを強化する,4
+AI Integration with Ultimate CSV Importer – ChatGPT & More,3
+Advanced WordPress Import & Export Techniques – Expert Tips,3
+Best Practices to Manage Large WordPress Sites Without Slow Down,3
+Crear tipos de entrada personalizados en WordPress,3
+Cómo importar csv en WordPress: Una guía detallada,3
+How to Create Custom Fields with ACF in WordPress,3
+How to Import & Export ACPT Fields in WordPress?,3
+How to Import Data from Excel to WordPress (Step-by-Step),3
+How to Migrate WordPress & WooCommerce Site Data,3
+Import Events into WordPress with Ultimate CSV Importer,3
+Pago - Smackcoders,3
+Plugins inteligentes para WordPress | Mejore su sitio web,3
+Smackcoders Refund Policy,3
+Supercharge SEO with RankMath Data Import & Export,3
+Unlock the Power of Free WP Plugin - Community Version Bliss,3
+User Role Management - Getting Started,3
+WP All Importの最良の代替: WP Ultimate CSV Importer,3
+WP Follow Up Email Archives - Smackcoders Inc,3
+WP Ultimate CSV Importer FAQ – Quick Help & Answers,3
+WPML Language Localization: Master Multilingual WordPress,3
+ha-megamenu-content-69899 - Smackcoders Inc,3
+A Guide to WordPress Caching: Speed Up Your Site (2025),2
+Automate WooCommerce Emails with WP Follow Up Emails,2
+Best WP All Import Alternative: WP Ultimate CSV Importer,2
+Caracteristicas de WP Ultimate CSV Importer Pro,2
+Contáctanos - Smackcoders,2
+Cómo importar productos de WooCommerce con campos personalizados,2
+Easy Inventory and Stock Manager Archives - Smackcoders Inc,2
+Ejemplo de CSV y XML de muestra - Ultimate CSV/XML Importer,2
+Elementor Import Export via CSV – Templates & Content,2
+How to Create a Form in WordPress Without Plugins,2
+How to Import Business Directory Listings in WordPress?,2
+How to Import Export Users with Multiple User Roles,2
+How to Import Posts or Products from Excel to WordPress,2
+How to Reduce Page Load Time on High-Content Sites,2
+"Import & Export Events, Venues & Organizers – The Events Calendar Compatibility",2
+Import & Export Slim SEO Metadata in WordPress,2
+"Import Export Listings from Business Directory, GeoDirectory & More",2
+Import MetaBox Fields with WP Ultimate CSV Importer,2
+Import Variable Products into WooCommerce Using CSV,2
+Import to Custom Fields - Guides for WordPress Users,2
+Importación avanzada de campos personalizados con CSV Importer,2
+Importación de Toolset Types para mayor eficiencia,2
+Importar productos de WooCommerce con el plugin CSV Importer,2
+Importar productos variables en WooCommerce como CSV,2
+Optimice la exportación de datos con Exportador definitivo,2
+Optimizar clonación campo personalizado de Meta Box,2
+Optimizing WordPress Database for Speed and Stability,2
+Organize Media Easily with AIO WP Media Library Manager,2
+Pasos sencillos para instalar cargadores Ioncube | Guía completa,2
+Polylang Import Translation for WordPress Multilingual Sites,2
+Safely Update Outdated WordPress Plugins & Clean Site Data,2
+Smackcoders利用規約,2
+Sobre Nosotros | Smackcoders (en inglés),2
+Taxonomías personalizadas con ACF: Potencia tu sitio web,2
+Toolset Types Import from CSV or XML | Ultimate CSV Importer,2
+"Ultimate CSV Importer 8.6 – WP Rentals, Serialized & More",2
+Una guía paso a paso para importar páginas de WordPress,2
+User Role Management Archives - Smackcoders Inc,2
+WPML Multilingual Import & Export with Ultimate CSV Importer,2
+WooCommerceでバリアブル商品のインポート方法,2
+WooCommerceの顧客のインポートとエクスポート,2
+WordPressでLMSデータのインポートとエクスポートを行う方法,2
+WordPressとWooCommerceのデータを移行する方法,2
+お問い合わせ - Smackcoders,2
+我々について | Smackcoders,2
+究極のCSVインポーター FAQで簡素化 - 迅速な回答を得ましょう!,2
+究極ガイド: WordPressで投稿をエクスポートする方法,2
+複数のユーザー役割を持つユーザーをインポート/エクスポートする方法,2
+2025年の初心者のためのWordPressのSEOガイド,1
+AI-Generated WordPress Content Import with Gemini & Claude,1
+Aumente sus clientes potenciales con WordPress Leads Builder,1
+Blog de Smackcoders | Características del producto y publicación,1
+CSV/XMLでWordPress投稿のインポート、ページ＆CPTも簡単に,1
+ChatGPT Integration with CSV Importer: Import Effortlessly,1
+ChatGPTとCSVインポーターの統合:簡単にインポート,1
+Complete Guide to Using AI in WordPress- Best Plugins & Tips,1
+Conviértete en socio – Producto / Servicios,1
+Creador de prospectos de Wordpress para cualquier profesional de CRM Archives - Smackcoders Inc,1
+Create an Online Store with WordPress – Easy Beginner Guide,1
+Custom Field Suite インポートの最適化 - ワークフローの強化,1
+Cómo exportar importar una sola publicación WordPress,1
+Cómo migrar datos de WordPress y WooCommerce,1
+Easy Inventory & Stock Manager for WooCommerce Plugin,1
+Explore Leads Builder FAQ and Video Tutorials,1
+"Export Import Single WordPress Post, Page, & Product Easily",1
+Funciones avanzadas de Polylang para sitios web multilingües,1
+Gestión de contenido multilingüe con Polylang e importador de CSV,1
+Guía completa para usar la IA en WordPress,1
+Guía de solución de problemas del importador CSV de WP Ultimate CSV,1
+How to Add a Free WordPress Contact Form – Easy Guide,1
+How to Import CSV - Smackcoders Inc,1
+How to Import Export Elementor Websites as CSV,1
+How to Import WooCommerce Orders? A Step-by-Step Guide,1
+How to Import WooCommerce Products with Custom Fields | ACF,1
+How to Import and Export Listings and Owners in WP Rentals,1
+How to Import and Export WordPress Users Easily,1
+How to Scale Your WordPress Site for High Traffic,1
+Import CSV to WordPress - Best Tips and How-To Guides,1
+Importación de datos de LearnPress | Guía fácil y rápida,1
+Importar campos personalizados ACF desde CSV y XML,1
+Importar categorías y etiquetas de WordPress con CSV Importer,1
+JetEngineデータのインポートとエクスポート| Ultimate CSV Importer,1
+Launch Your WordPress Site in 12 Steps,1
+Los 10 mejores plugins de SEO de WordPress en 2025,1
+Meta Boxカスタムフィールドクローンで効率を向上,1
+Meta Boxカスタムフィールドデータインポートエクスポート,1
+Monthly WordPress Maintenance Checklist,1
+Polylang Import Translations – Manage Multilingual Content Easily,1
+Política de privacidad: Protegemos su información,1
+RankMath Data Import & ExportでSEOを強化,1
+Reliable WordPress Backup & Restore Strategy,1
+SEO Import Made Easy with WP Ultimate CSV Importer,1
+Smackcodersブログ|製品の機能と投稿,1
+Smackcodersマイアカウントポータル,1
+Soporte de Smackcoders,1
+Top 4 Best WordPress Popup Builders,1
+Ultimate CSV Importer 8.5 – Data Export with WP Query & more,1
+Ultimate CSV Importer Modulesでインポートする方法,1
+Ultimate CSV Importer Pro v8.2 - Excel Import Export & More,1
+Ultimate CSV Importer による AI統合 – ChatGPT など,1
+Ultimate CSV Importerによる多言語コンテンツ管理,1
+Ultimate Exporterでデータエクスポートを最適化,1
+"Ver Artículos del Carrito de la Compra - Productos, Plugins y Módulos de Smackcoders",1
+WP Rentalsで不動産と所有者をインポート/エクスポート,1
+WP Ultimate CSV Importer - Documentación,1
+WP Ultimate CSV Importer - ドキュメント,1
+WP Ultimate CSV Importerで簡単にできるSEOインポート,1
+WooCommerce Tutorials – Master Online Store Management,1
+WooCommerceの注文をインポートする方法は?,1
+WooCommerceインベントリマネージャー-簡単な在庫管理,1
+WordPress Archives - Smackcoders Inc,1
+WordPress Guide – Essential Tips & Tutorials,1
+WordPressでAI を使用する方法 | 完全ガイド,1
+WordPressでシリアル化されたフィールドのインポートする,1
+WordPressにJetReviewデータをインポートする方法,1
+WordPressユーザーのインポートとエクスポート方法を解説,1
+WordPressユーザーのエクスポート方法：簡単ステップガイド,1
+black friday - Smackcoders Inc,1
+export wordpress to a new server - Smackcoders Inc,1
+¿Cómo migrar Shopify a WooCommerce? Guía fácil y rápida,1
+​WooCommerceの注文をGoogleスプレッドシートにエクスポートする,1
+あなたにぴったりの製品パッケージを選択してください:価格設定,1
+インポート/エクスポートユーザーメンバー - Ultimate Members,1
+カスタムフィールドを使用したWooCommerce製品のインポート,1
+サンプルCSV&XMLファイル - WP Ultimate CSV/XML Importer,1
+ショッピングカートのアイテムを表示 - Smackcodersの製品、プラグイン、モジュール,1
+ワードプレス Archives - Smackcoders Inc,1
+ワードプレス製品 - Smackcoders Inc,1
+条件付きの高度なインポートフィルター,1
+
+Table: Nth day - DAU / MAU, DAU / WAU, WAU / MAU
+nthDay,dauPerMau,dauPerWau,wauPerMau
+0000,0.03904015914459779,0.17367256637168141,0.2247917443739898
+0002,0.036923829318987654,0.17257142857142857,0.21396258711333904
+0001,0.03634806021294823,0.16555183946488294,0.21955696977114184
+0003,0.036244222816832886,0.17067583046964491,0.21235709073218195
+
+Table: Language - Active users
+language,activeUsers
+English,656
+Chinese,159
+Japanese,137
+Spanish,52
+French,29
+Italian,20
+German,19
+Portuguese,14
+Dutch,13
+Russian,11
+Turkish,7
+Polish,5
+Ukrainian,4
+Catalan,3
+Hungarian,3
+Danish,2
+Slovak,2
+Swedish,2
+Arabic,1
+Bulgarian,1
+Croatian,1
+Finnish,1
+Greek,1
+Hebrew,1
+Lithuanian,1
+Persian,1
+Thai,1
+

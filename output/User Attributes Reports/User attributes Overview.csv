@@ -1,0 +1,848 @@
+Table: Country ID
+countryId,activeUsers
+CN,285
+IN,167
+JP,141
+US,125
+SG,78
+GB,52
+ES,44
+DE,24
+FR,23
+NL,22
+IT,19
+PK,19
+BR,14
+AU,13
+BD,12
+CA,10
+RO,10
+TR,9
+NG,8
+ID,7
+RU,7
+UA,7
+VN,7
+CL,6
+IE,6
+MX,6
+PL,6
+TH,6
+AE,5
+ZA,5
+AT,4
+HK,4
+IL,4
+MY,4
+RS,4
+SE,4
+DK,3
+EG,3
+HU,3
+SK,3
+AR,2
+BE,2
+BG,2
+CH,2
+EE,2
+FI,2
+GH,2
+HR,2
+KE,2
+MA,2
+PH,2
+PT,2
+VE,2
+,1
+(not set),1
+AL,1
+AM,1
+BF,1
+GE,1
+GR,1
+GT,1
+IR,1
+KH,1
+KW,1
+LB,1
+LT,1
+MD,1
+MF,1
+MK,1
+PE,1
+RE,1
+SI,1
+SY,1
+TT,1
+TZ,1
+UY,1
+UZ,1
+ZM,1
+
+Table: City
+city,activeUsers
+(not set),178
+Lanzhou,114
+Singapore,78
+,65
+Chennai,62
+Madurai,31
+Ashburn,19
+Coimbatore,13
+London,13
+Osaka,12
+New York,10
+Council Bluffs,9
+Chiyoda City,8
+Shanghai,8
+Amsterdam,7
+Karachi,7
+Los Angeles,7
+Madrid,7
+Shibuya,7
+Sydney,7
+Delhi,6
+Dhaka,6
+Frankfurt am Main,6
+Shinjuku City,6
+Ahmedabad,5
+Bengaluru,5
+Brisbane,5
+Fukuoka,5
+Kobe,5
+Lahore,5
+Milan,5
+Barcelona,4
+Faisalabad,4
+Hanoi,4
+Jaipur,4
+Lagos,4
+Minato City,4
+Santiago,4
+Sapporo,4
+Tirunelveli,4
+Toronto,4
+Yokohama,4
+Abu Dhabi,3
+Bangkok,3
+Belgrade,3
+Brighton and Hove,3
+Dnipro,3
+Dublin,3
+Hamamatsu,3
+Hangzhou,3
+Hong Kong,3
+Indore,3
+Istanbul,3
+Kyiv,3
+Mumbai,3
+Nagoya,3
+Navan,3
+Nerima City,3
+Paris,3
+Playa del Carmen,3
+Pune,3
+Saitama,3
+Salem,3
+San Jose,3
+Sendai,3
+Suzhou,3
+Aarhus,2
+Accra,2
+Ankara,2
+Atlanta,2
+Birmingham,2
+Bordeaux,2
+Bratislava,2
+Budapest,2
+Caserta,2
+Chiba,2
+Czestochowa,2
+Dubai,2
+Edinburgh,2
+Edmonton,2
+Ghaziabad,2
+Gurugram,2
+Ibadan,2
+Ichikawa,2
+Imperatriz,2
+Jashore,2
+Kita City,2
+Kolkata,2
+Kyoto,2
+Leeds,2
+Lviv,2
+Marbella,2
+Mexico City,2
+Moscow,2
+Munich,2
+Nagpur,2
+Nara,2
+Niiza,2
+North Charleston,2
+Padua,2
+Rajkot,2
+Reston,2
+Salt Lake City,2
+Sao Paulo,2
+Swindon,2
+Tallinn,2
+Tel Aviv-Yafo,2
+Thoothukudi,2
+Utrecht,2
+Utsunomiya,2
+Vienna,2
+Warsaw,2
+Zhuhai,2
+6th of October City,1
+Abuja,1
+Ageo,1
+Akersberga,1
+Anaheim,1
+Angouleme,1
+Antalya,1
+Aomori,1
+Baltimore,1
+Bando,1
+Bandung,1
+Barasat,1
+Batam,1
+Bayan Lepas,1
+Beijing,1
+Beirut,1
+Belfast,1
+Benoni,1
+Berlin,1
+Bezerros,1
+Biddulph,1
+Bilbao,1
+Bloemfontein,1
+Blumenau,1
+Boras,1
+Boston,1
+Bowie,1
+Brasilia,1
+Bremen,1
+Bruges,1
+Buckley,1
+Buenos Aires,1
+Buftea,1
+Buhl,1
+Butler,1
+Cape Coral,1
+Cape Town,1
+Castleford,1
+Chamonix,1
+Chapadinha,1
+Chattogram,1
+Chicago,1
+Chisinau,1
+Chuo City,1
+Clearwater,1
+Cobourg,1
+Cologne,1
+Corabia,1
+Cournon-d'Auvergne,1
+Cumana,1
+Curitiba,1
+Cutler Bay,1
+Dallas,1
+Dalung,1
+Dar es Salaam,1
+Des Moines,1
+Deventer,1
+Dinajpur,1
+Donetsk,1
+Donostia-San Sebastian,1
+Dos Hermanas,1
+Drogheda,1
+Dundee,1
+Dusseldorf,1
+Eindhoven,1
+El Prat de Llobregat,1
+Elazig,1
+Eskisehir,1
+Espoo,1
+Essen,1
+Fanayama,1
+Florence,1
+Forest City,1
+Freising,1
+Fresno,1
+Fuchu,1
+Fuji,1
+Fujioka,1
+Fukui,1
+Funabashi,1
+Garden Grove,1
+Gijon,1
+Gouda,1
+Graz,1
+Grenoble,1
+Guatemala City,1
+Ha Long,1
+Hachinohe,1
+Halmstad,1
+Hamburg,1
+Hattersheim am Main,1
+Heerhugowaard,1
+Helsinki,1
+Higashimurayama,1
+Himeji,1
+Hiroshima,1
+Ho Chi Minh City,1
+Hod Hasharon,1
+Hyderabad,1
+Iasi,1
+Imola,1
+Indianapolis,1
+Islamabad,1
+Isparta,1
+Iwaizumi,1
+Jagadhri,1
+Jakarta,1
+Jalandhar,1
+Jandira,1
+Jiaxing,1
+Johannesburg South,1
+Kariyapatti,1
+Kashiba,1
+Kashihara,1
+Kashiwa,1
+Kassel,1
+Kasukabe,1
+Kawasaki,1
+Keene,1
+Kharkiv,1
+Kingston,1
+Kissimmee,1
+Kisumu,1
+Kitakyushu,1
+Kiyosu,1
+Kizugawa,1
+Kodaira,1
+Kokubunji,1
+Koto City,1
+Krasnoyarsk,1
+Kuala Lumpur,1
+Kuki,1
+Kumano,1
+Kurashiki,1
+Kurayoshi,1
+Kusatsu,1
+L'Isle-Jourdain,1
+Laconia,1
+Lafayette,1
+Lakewood,1
+Langenhagen,1
+Las Palmas de Gran Canaria,1
+Las Pinas,1
+Latina,1
+Le Teich,1
+Limerick,1
+Lincolnwood,1
+Lino Lakes,1
+Lisbon,1
+Lleida,1
+Londrina,1
+Lucknow,1
+Ludhiana,1
+Lugo,1
+Lusaka,1
+Luxor,1
+Lysekil,1
+Lyuboml',1
+Maebashi,1
+Maipu,1
+Makassar,1
+Marrakesh,1
+Marseille,1
+Marshfield,1
+Matsudo,1
+Matsumoto,1
+Meguro City,1
+Melbourne,1
+Melrose,1
+Middlesbrough,1
+Mira Bhayandar,1
+Modi'in-Maccabim-Re'ut,1
+Moirans,1
+Molfetta,1
+Monnaie,1
+Montevideo,1
+Montpellier,1
+Mueang Chiang Mai District,1
+Municipality of Ivancna Gorica,1
+Municipality of Strumitsa,1
+Munster,1
+Murcia,1
+Nairobi,1
+Nakano City,1
+Needham,1
+New Delhi,1
+New Orleans,1
+Newhaven,1
+Nha Trang,1
+Nice,1
+Nieuw-Vennep,1
+Niigata,1
+Nishitokyo,1
+Nizhny Novgorod,1
+Noida,1
+Norderstedt,1
+Oakland,1
+Odesa,1
+Okemos,1
+Olstykke,1
+Omaha,1
+Orpington,1
+Ouagadougou,1
+Overland Park,1
+Oxford,1
+Palacios,1
+Palma,1
+Pasig,1
+Paso Robles,1
+Pensacola,1
+Perg,1
+Perm,1
+Petaling Jaya,1
+Philadelphia,1
+Pilisvorosvar,1
+Pimpri-Chinchwad,1
+Piraeus,1
+Plymouth,1
+Port Chester,1
+Port of Spain,1
+Portsmouth,1
+Powell,1
+Prayagraj,1
+Prineville,1
+Purmerend,1
+Quimper,1
+Rahim Yar Khan,1
+Ravenna,1
+Rennes,1
+Reno,1
+Richardson,1
+Rio de Janeiro,1
+Roodepoort,1
+Roosendaal,1
+Rosario,1
+Rotterdam,1
+Rouen,1
+Rowlett,1
+Rudolstadt,1
+Rzeszow,1
+Sabadell,1
+Sabang,1
+Saga,1
+Sagamihara,1
+Sahibzada Ajit Singh Nagar,1
+Sahiwal,1
+Saint Petersburg,1
+Saint Pierre,1
+Sakai,1
+Sala Dan,1
+Sale,1
+Salgueiro,1
+Salmiya,1
+Samorin,1
+San Cristobal,1
+San Diego,1
+San Leandro,1
+San Sebastian de los Reyes,1
+Sankarankovil,1
+Sant Cugat del Valles,1
+Sant'Ambrogio di Valpolicella,1
+Santa Rosa,1
+Santiago de Queretaro,1
+Sao Lourenco da Mata,1
+Sarasota,1
+Satellite Beach,1
+Satu Mare,1
+Seri Kembangan,1
+Shimizu,1
+Shimotsuma,1
+Shinagawa City,1
+Sileby,1
+Sivakasi,1
+Skewen,1
+Skjern,1
+South Plainfield,1
+Spijkenisse,1
+Stockholm,1
+Stockport,1
+Suginami City,1
+Suita,1
+Surat,1
+Surrey,1
+Takasaki,1
+Tashkent,1
+Tbilisi,1
+Tehran,1
+Tendo,1
+The Dalles,1
+The Woodlands,1
+Tiruchirappalli,1
+Tongi,1
+Toon,1
+Toride,1
+Torre del Mar,1
+Turin,1
+Udine,1
+Udupi,1
+Ueda,1
+Urasoe,1
+Varese,1
+Varna,1
+Vecindario,1
+Venlo,1
+Vero Beach,1
+Vigo,1
+Vigonza,1
+Vilnius,1
+Vinnytsia,1
+Visakhapatnam,1
+Vitoria-Gasteiz,1
+Vlaardingen,1
+Wakayama,1
+Washington,1
+Watertown,1
+Wauwatosa,1
+Wenzhou,1
+Whitley Bay,1
+Wiesbaden,1
+Windsor,1
+Woluwe-Saint-Lambert,1
+Wschowa,1
+Wymondham,1
+Wyndmoor,1
+Wyoming,1
+Yao,1
+Yokkaichi,1
+Zagreb,1
+Zamora,1
+Zaporizhzhia,1
+Zaragoza,1
+Zurich,1
+
+Table: Language
+language,activeUsers
+English,656
+Chinese,159
+Japanese,137
+Spanish,52
+French,29
+Italian,20
+German,19
+Portuguese,14
+Dutch,13
+Russian,11
+Turkish,7
+Polish,5
+Ukrainian,4
+Catalan,3
+Hungarian,3
+Danish,2
+Slovak,2
+Swedish,2
+Arabic,1
+Bulgarian,1
+Croatian,1
+Finnish,1
+Greek,1
+Hebrew,1
+Lithuanian,1
+Persian,1
+Thai,1
+
+Table: Region
+region,activeUsers
+(not set),210
+Gansu,114
+Tamil Nadu,113
+,61
+Tokyo,47
+England,39
+Virginia,21
+California,20
+Osaka,15
+New York,14
+Punjab,14
+Iowa,10
+North Holland,10
+Catalonia,9
+Hessen,9
+Maharashtra,9
+Florida,8
+Gujarat,8
+Madrid,8
+Saitama,8
+Shanghai,8
+Chiba,7
+Delhi Division,7
+Dhaka Division,7
+New South Wales,7
+Ontario,7
+Sindh,7
+Andalusia,6
+Auvergne-Rhone-Alpes,6
+Fukuoka,6
+Hyogo,6
+Kanagawa,6
+Karnataka,6
+Lombardy,6
+Texas,6
+New Jersey,5
+Queensland,5
+Santiago Metropolitan Region,5
+Shizuoka,5
+Uttar Pradesh,5
+Zhejiang,5
+Aichi,4
+Colorado,4
+Hanoi,4
+Hokkaido,4
+Lagos,4
+Madhya Pradesh,4
+Nara,4
+North Rhine-Westphalia,4
+Nouvelle-Aquitaine,4
+Rajasthan,4
+South Holland,4
+Abu Dhabi,3
+Bangkok,3
+Basque Country,3
+Bavaria,3
+Brittany,3
+Campania,3
+County Meath,3
+Dnipropetrovsk Oblast,3
+Gauteng,3
+Haryana,3
+Ibaraki,3
+Ile-de-France,3
+Istanbul,3
+Jiangsu,3
+Kyiv city,3
+Kyoto,3
+Massachusetts,3
+Michigan,3
+Miyagi,3
+Quintana Roo,3
+Scotland,3
+State of Maranhao,3
+State of Pernambuco,3
+State of Sao Paulo,3
+Valencian Community,3
+Veneto,3
+West Bengal,3
+Alberta,2
+Ankara,2
+Aomori,2
+Balearic Islands,2
+Bratislava Region,2
+Budapest,2
+Canary Islands,2
+Center District,2
+Central Denmark Region,2
+Chittagong Division,2
+County Dublin,2
+Dubai,2
+Emilia-Romagna,2
+Federal Capital Territory,2
+Galicia,2
+Georgia,2
+Greater Accra Region,2
+Guangdong Province,2
+Gunma,2
+Harju County,2
+Illinois,2
+Khulna Division,2
+La Rioja,2
+Lviv Oblast,2
+Maryland,2
+Masovian Voivodeship,2
+Metro Manila,2
+Mexico City,2
+Mie,2
+Moscow,2
+Nagano,2
+North Brabant,2
+Occitanie,2
+Ohio,2
+Oregon,2
+Oyo,2
+Provence-Alpes-Cote d'Azur,2
+Region of Murcia,2
+Selangor,2
+Silesian Voivodeship,2
+South Carolina,2
+State of Parana,2
+Stockholm County,2
+Tel Aviv District,2
+Tochigi,2
+Utah,2
+Utrecht,2
+Uusimaa,2
+Vienna,2
+Wales,2
+Aceh,1
+Andhra Pradesh,1
+Antalya,1
+Apulia,1
+Aragon,1
+Asturias,1
+Attica,1
+Baden-Wurttemberg,1
+Bali,1
+Beijing,1
+Beirut Governorate,1
+Berlin,1
+Bourgogne-Franche-Comte,1
+Bremen,1
+British Columbia,1
+Brussels,1
+Buenos Aires,1
+Cairo Governorate,1
+Capital Region of Denmark,1
+Castile and Leon,1
+Centre Region,1
+Centre-Val de Loire,1
+Chiang Mai,1
+Chisinau,1
+City of Zagreb,1
+Community of Madrid,1
+County Louth,1
+District of Columbia,1
+Donetsk Oblast,1
+Ehime,1
+Elazig,1
+Eskisehir,1
+Extremadura,1
+Federal District,1
+Federal Territory of Kuala Lumpur,1
+Fier County,1
+Flanders,1
+Free State,1
+Friuli-Venezia Giulia,1
+Fukui,1
+Gelderland,1
+Giza Governorate,1
+Grosuplje,1
+Guatemala Department,1
+Halland County,1
+Hamburg,1
+Hawalli Governorate,1
+Hiroshima,1
+Ho Chi Minh City,1
+Iasi County,1
+Ilfov County,1
+Indiana,1
+Islamabad Capital Territory,1
+Isparta,1
+Iwate,1
+Jakarta,1
+Jambol,1
+Kansas,1
+Khanh Hoa,1
+Kharkiv Oblast,1
+Kisumu County,1
+Kocaeli,1
+Krabi,1
+Krasnoyarsk Krai,1
+Lazio,1
+Lima Province,1
+Limburg,1
+Limerick,1
+Lisbon,1
+Los Rios,1
+Louisiana,1
+Lower Saxony,1
+Lubusz Voivodeship,1
+Lusaka Province,1
+Luxor Governorate,1
+Madeira,1
+Marrakesh-Safi,1
+Minnesota,1
+Missouri,1
+Montevideo Department,1
+Mukdahan,1
+Nairobi County,1
+Nebraska,1
+Neuchatel,1
+Nevada,1
+New Hampshire,1
+Niigata,1
+Nizhny Novgorod Oblast,1
+Normandy,1
+North Carolina,1
+North Sumatra,1
+Northern Ireland,1
+Odesa Oblast,1
+Okayama,1
+Okinawa,1
+Olt County,1
+Overijssel,1
+Penang,1
+Pennsylvania,1
+Perm Krai,1
+Pest County,1
+Piedmont,1
+Podkarpackie Voivodeship,1
+Port of Spain Corporation,1
+Prey Veng Province,1
+Primorje-Gorski Kotar County,1
+Quang Ninh,1
+Queretaro,1
+Rabat-Sale-Kenitra,1
+Rangpur Division,1
+Riau Islands,1
+Saga,1
+Saint Petersburg,1
+Saint-Pierre,1
+Santa Fe Province,1
+Satu Mare,1
+Schleswig-Holstein,1
+Shiga,1
+South Dakota,1
+South Sulawesi,1
+State of Rio de Janeiro,1
+State of Santa Catarina,1
+Styria,1
+Sucre,1
+Tachira,1
+Tbilisi,1
+Telangana,1
+Ternopil Oblast,1
+Thuringia,1
+Tottori,1
+Trnava Region,1
+Tuscany,1
+Upper Austria,1
+Varna,1
+Vastra Gotaland County,1
+Victoria,1
+Vilnius County,1
+Vinnytsia Oblast,1
+Vojvodina,1
+Volyn Oblast,1
+Wakayama,1
+West Java,1
+Western Cape,1
+Wisconsin,1
+Yamagata,1
+Zaporizhia Oblast,1
+Zurich,1
+
+Table: Continent
+continent,activeUsers
+Asia,681
+Europe,259
+Americas,170
+Africa,26
+Oceania,13
+,1
+(not set),1
+
